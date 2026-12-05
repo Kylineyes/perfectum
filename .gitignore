@@ -1,0 +1,10 @@
+# 真实环境变量文件及临时副本可能包含密码、密钥；规则适用于任意层级。
+.env
+.env.*
+!.env.example
+
+# 检查工具可装在仓库根目录的本地 Python 虚拟环境中。
+/.venv/
+
+# CookieCloud 的持久化数据可能包含浏览器会话信息。
+/cookiecloud/data/

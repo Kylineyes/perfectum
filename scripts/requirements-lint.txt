@@ -1,0 +1,4 @@
+# 固定本地与 CI 的检查工具版本；这些依赖仅用于开发，不用于部署。
+shellcheck-py==0.11.0.1
+yamllint==1.38.0
+editorconfig-checker==3.11.1

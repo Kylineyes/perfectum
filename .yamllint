@@ -1,0 +1,8 @@
+# 以 yamllint 默认规则为基础，统一检查 YAML 的结构和风格。
+extends: default
+
+rules:
+  # Compose 等单文档配置不要求写 ---。
+  document-start: disable
+  # 120 字符行宽统一由 scripts/check-width.py 检查，避免重复报告。
+  line-length: disable
